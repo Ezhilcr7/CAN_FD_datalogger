@@ -1,0 +1,10 @@
+{
+  "channel": "can1",
+  "baudrate": 250000,
+  "sample_point": 0.8,
+  "dbitrate": 2000000,
+  "dsample_point": 0.8,
+  "fd": true,
+  "ECUID": "0x18DA00FA",
+  "FileSize": 1
+}

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/log.dir/src/main.cpp.o CMakeFiles/log.dir/src/config_manager.cpp.o CMakeFiles/log.dir/src/can_interface.cpp.o -o log 

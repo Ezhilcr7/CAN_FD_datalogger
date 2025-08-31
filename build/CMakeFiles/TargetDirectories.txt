@@ -1,0 +1,3 @@
+/home/pi/fd/build/CMakeFiles/log.dir
+/home/pi/fd/build/CMakeFiles/edit_cache.dir
+/home/pi/fd/build/CMakeFiles/rebuild_cache.dir
